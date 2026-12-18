@@ -1,0 +1,55 @@
+<form action="#" method="post">
+  <h3>ЗАО Птицефабрика №1</h3>
+
+  <table>
+    <tr>
+      <td align="right">Фамилия</td>
+      <td><input type="text" name="surname"></td>
+    </tr>
+    <tr>
+      <td align="right">Инициалы</td>
+      <td><input type="text" name="initials"></td>
+    </tr>
+    <tr>
+      <td align="right">Пароль</td>
+      <td><input type="password" name="password"></td>
+    </tr>
+    <tr>
+      <td align="right">Адрес получателя</td>
+      <td><input type="text" name="address" size="60"></td>
+    </tr>
+    <tr>
+      <td align="right">Количество</td>
+      <td><input type="text" name="quantity" size="5"></td>
+    </tr>
+    <tr>
+      <td align="right">Тип</td>
+      <td>
+        <select name="type1">
+          <option>Куриные</option>
+          <option>Перепелиные</option>
+        </select>
+        <select name="type2">
+          <option>Отборные</option>
+          <option>Столовые</option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td align="right">Доставка</td>
+      <td>
+        <label><input type="radio" name="delivery" value="mail"> Почтой</label>
+        <label><input type="radio" name="delivery" value="electronic"> Электронно</label>
+        <label><input type="radio" name="delivery" value="courier"> Курьером</label>
+      </td>
+    </tr>
+    <tr>
+      <td align="right">Требуется накладная</td>
+      <td><input type="checkbox" name="invoice"></td>
+    </tr>
+    <tr>
+      <td align="right">Дополнительная информация</td>
+      <td><textarea name="info" rows="4" cols="50"></textarea></td>
+    </tr>
+  </table>
+</form>
